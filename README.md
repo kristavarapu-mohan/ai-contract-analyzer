@@ -1,1 +1,3 @@
-# ai-contract-analyzer
+## ai-contract-analyzer
+- OCR
+- AI
